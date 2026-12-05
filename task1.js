@@ -1,12 +1,16 @@
+const number = 5;
 
-let text = "Люди-люди під Полтавою!";
-let number = 67;
-let isStudent = true;
-let emptyValue = null;
-let undefinedValue = undefined;
+console.log("Таблиця множення (for):");
 
-console.log(text);
-console.log(number);
-console.log(isStudent);
-console.log(emptyValue);
-console.log(undefinedValue);
+for (let i = 1; i <= 10; i++) {
+    console.log(`${number} x ${i} = ${number * i}`);
+}
+
+console.log("Таблиця множення (while):");
+
+let i = 1;
+
+while (i <= 10) {
+    console.log(`${number} x ${i} = ${number * i}`);
+    i++;
+}
